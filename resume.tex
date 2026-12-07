@@ -1,0 +1,177 @@
+\documentclass[9.5pt,a4paper]{article}
+
+% --- PACKAGES & FONT COMPATIBILITY ---
+\usepackage[T1]{fontenc}        % Modern font encoding, fixes font substitutions
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}            % Scalable Latin Modern (fixes size <20> substitutions)
+\usepackage{microtype}          % Optimizes spacing and eliminates \hbox badness
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+% Page layout: strictly budgeted for 1 page
+\usepackage[left=0.44in,right=0.44in,top=0.34in,bottom=0.34in]{geometry}
+
+% Palette: Dark executive slate & deep research navy
+\definecolor{primary}{HTML}{0F172A}   % Slate 900
+\definecolor{accent}{HTML}{0284C7}    % Bright Professional Cyan/Blue
+\definecolor{accentdark}{HTML}{0369A1}% Deep Sky Blue / Research Navy
+\definecolor{darkgray}{HTML}{334155}  % Slate 700
+\definecolor{lightgray}{HTML}{64748B} % Slate 500
+\definecolor{rulecolor}{HTML}{94A3B8} % Slate 400
+\definecolor{badgebg}{HTML}{F1F5F9}   % Soft Slate Light Gray
+\definecolor{badgeborder}{HTML}{CBD5E1}% Border for target badge
+
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Compact section formatting
+\titleformat{\section}{
+  \vspace{-7.5pt}\raggedright\normalsize\bfseries\color{primary}
+}{}{0em}{}[\color{rulecolor}\titlerule \vspace{-4pt}]
+
+% Ultra-tight list items budgeted for single page
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.05em, itemsep=0.4pt, parsep=0pt, topsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\begin{document}
+
+% ==============================================================================
+% 1. HEADER & 7. PHOTO (Image Section Kept 100% Unchanged)
+% ==============================================================================
+\noindent
+\begin{minipage}[c]{0.81\textwidth}
+    {\LARGE \textbf{\color{primary}EKJOT SINGH}} \\[2.5pt]
+    {\footnotesize
+    \href{mailto:ekjotmakhija@gmail.com}{\textbf{\color{accent}ekjotmakhija@gmail.com}} \ {\color{rulecolor}$\vert$} \ 
+    \href{tel:+917250690620}{\textbf{\color{accent}+91 7250690620}} \ {\color{rulecolor}$\vert$} \ 
+    \href{https://linkedin.com/in/ekjot-singh-thefirst}{\textbf{\color{accent}linkedin.com/in/ekjot-singh-thefirst}} \ {\color{rulecolor}$\vert$} \ 
+    \href{https://github.com/ekjotsinghmakhija}{\textbf{\color{accent}github.com/ekjotsinghmakhija}}
+    } \\[3pt]
+    \tikz[baseline=(node.base)]{
+        \node[fill=badgebg, draw=badgeborder, rounded corners=2pt, inner sep=2.5pt] (node) {
+            \fontsize{8pt}{10pt}\selectfont
+            {\textbf{\color{accentdark}TARGET:}} {\textbf{\color{primary}Anthropic}} \ {\color{rulecolor}$\vert$} \ 
+            {\textbf{\color{darkgray}Role:}} {\color{primary}Member of Technical Staff (MTS) -- Frontier Alignment \& Distributed AI Systems}
+        };
+    }
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.16\textwidth}
+    \raggedleft
+    % Clean circular/framed photo placeholder or actual image insertion (100% UNCHANGED)
+    \IfFileExists{avatar.png}{
+        \includegraphics[width=1.85cm,height=2.25cm,keepaspectratio]{avatar.png}
+    }{
+        \begin{tikzpicture}
+            \draw[rulecolor, thick, fill=gray!8] (0,0) rectangle (1.85, 2.22);
+            \node[align=center, color=lightgray] at (0.925, 1.11) {\fontsize{7pt}{8pt}\selectfont \textbf{EKJOT}\\[1pt]PHOTO};
+        \end{tikzpicture}
+    }
+\end{minipage}
+
+\vspace{-4pt}
+
+% ==============================================================================
+% 2. PROFESSIONAL SUMMARY & FUTURE PLANS
+% ==============================================================================
+\section{Professional Summary \& Future Research Vision}
+{\footnotesize AI researcher and systems engineer working at the boundary of foundational pre-training and safe inference runtime design. Having engineered open-weight reasoning models (\textbf{Arvi 20B MoE}), competitive document VLMs (\textbf{MahenOCR}), and low-level agent OS runtimes in Rust, my work centers on replacing brittle post-hoc guardrails with mathematically grounded, intrinsic model safety. \textbf{Future Direction at Anthropic:} Intend to scale mechanistic interpretability and attention-refraction protocols (M-NAAR) into large-scale pre-training runs, treating safety alignment and sparse circuit steering not as post-training patches, but as core architectural invariants of frontier reasoning models.}
+
+% ==============================================================================
+% 3. EDUCATION
+% ==============================================================================
+\section{Education}
+\textbf{Vellore Institute of Technology (VIT)} \hfill Bhopal, India \\
+\textit{\footnotesize Bachelor of Technology in Computer Science and Engineering (Specialization: AI \& Systems)} \hfill \textbf{\footnotesize 2024 -- 2028} \\
+\vspace{-5pt}
+
+% ==============================================================================
+% 4. SKILLS
+% ==============================================================================
+\section{Technical Skills \& Core Competencies}
+\begin{itemize}[leftmargin=1.05em, itemsep=0.4pt, parsep=0pt, topsep=1pt]
+    \item \textbf{\footnotesize Core Languages:} {\footnotesize Rust, C/C++, Go, Python, TypeScript, SQL, x86 Assembly, Bash.}
+    \item \textbf{\footnotesize AI Frameworks \& Infrastructure:} {\footnotesize PyTorch, FlashAttention-3, PyTorch FSDP, vLLM, HuggingFace, ONNX Runtime, CUDA, Triton.}
+    \item \textbf{\footnotesize AI Alignment, Safety \& Interpretability:} {\footnotesize Intrinsic Unlearning (M-NAAR), Mechanistic Interpretability, SAEs, RLVR, Model Steering.}
+    \item \textbf{\footnotesize Systems \& Distributed Architecture:} {\footnotesize Multi-Agent Runtimes (WASM sandboxing), PostgreSQL Internals (CDC, RLS), Graph-Vector DBs.}
+\end{itemize}
+\vspace{-2.5pt}
+
+% ==============================================================================
+% 5. WORK EXPERIENCE
+% ==============================================================================
+\section{Work Experience}
+\textbf{RadonHarbor (Stealth AI Startup)} \hfill \textit{\footnotesize Remote} \\
+\textit{\footnotesize Co-Founder \& Chief Technology Officer (CTO)} \hfill \textbf{\footnotesize Jul 2026 -- Present}
+\resumeItemListStart
+    \item {\footnotesize Architected \textbf{AEGIS}, an autonomous multi-agent OS in Rust/Python with WebAssembly (WASM) micro-sandboxes, achieving 95\%+ enterprise accuracy.}
+    \item {\footnotesize Engineered zero-trust permission models and low-latency telemetry pipelines enforcing cryptographically verifiable agent actions.}
+\resumeItemListEnd
+
+\textbf{Metanthropic AI (Stealth AI Research Lab)} \hfill \textit{\footnotesize Remote} \\
+\textit{\footnotesize Founder \& Chief Scientist} \hfill \textbf{\footnotesize Nov 2025 -- Present}
+\resumeItemListStart
+    \item {\footnotesize Pre-trained open-weight reasoning models from scratch, including \textbf{Arvi 20B MoE} (adopted by 10,000+ researchers and engineers).}
+    \item {\footnotesize Pioneered intrinsic safety protocols in PyTorch/C++ including \textbf{M-NAAR} (Attention Refraction) for deterministic non-destructive unlearning.}
+\resumeItemListEnd
+
+% ==============================================================================
+% 9. INTERNSHIP / INDUSTRY SYSTEMS EXPERIENCE
+% ==============================================================================
+\section{Industry Internships \& Systems Maintainership}
+\textbf{Tealbase (Open Source Backend Platform)} \hfill \textit{\footnotesize Remote} \\
+\textit{\footnotesize Lead Systems Engineering Intern / Core Architecture Lead} \hfill \textbf{\footnotesize Aug 2025 -- Sep 2026}
+\resumeItemListStart
+    \item {\footnotesize Engineered a high-throughput Postgres BaaS in Go with auto-generated REST/WebSocket APIs, serving 10+ SMBs with sub-50ms CDC streaming.}
+    \item {\footnotesize Built end-to-end Row-Level Security (RLS) enforcement layers directly binding JWT state claims to database execution kernels.}
+\resumeItemListEnd
+
+% ==============================================================================
+% 8. PROJECTS
+% ==============================================================================
+\section{Flagship Research Systems \& Projects}
+\textbf{Arvi 20B: Open-Weight Sparse MoE Reasoning Model} $\vert$ \textit{\footnotesize PyTorch, FlashAttention-3, FSDP, AWQ} \hfill \textbf{\footnotesize Jan 2026}
+\resumeItemListStart
+    \item {\footnotesize Pre-trained a 20.9B parameter sparse MoE (3.6B active params/token) rivaling frontier models at $<10\times$ GPU compute footprint (10k+ downloads).}
+\resumeItemListEnd
+
+\textbf{ParachuteDB: Low-Latency OLTP Graph-Vector Database} $\vert$ \textit{\footnotesize Rust, HNSW, Graph Traversal, SIMD} \hfill \textbf{\footnotesize 2026}
+\resumeItemListStart
+    \item {\footnotesize Engineered an ACID-compliant OLTP graph-vector database in Rust, unifying high-dimensional vector similarity search with low-latency traversal.}
+\resumeItemListEnd
+
+\textbf{VostSQL \& sim8086: Systems Programming from Scratch} $\vert$ \textit{\footnotesize C/C++, libpq, Qt6, x86 Assembly} \hfill \textbf{\footnotesize 2025 -- 2026}
+\resumeItemListStart
+    \item {\footnotesize Developed a modular relational database engine in C/C++ with custom disk paging alongside a cycle-accurate Intel 8086 hardware emulator.}
+\resumeItemListEnd
+
+% ==============================================================================
+% 10. WORKSHOPS, CONFERENCES & SEMINARS
+% ==============================================================================
+\section{Conferences, Workshops \& Seminars}
+\begin{itemize}[leftmargin=1.05em, itemsep=0.4pt, parsep=0pt, topsep=1pt]
+    \item \textbf{\footnotesize ICDAR 2025 DIMT Challenge:} {\footnotesize Presented \textbf{MahenOCR} (1B Soundness-Aware VLM), achieving \textbf{\#1 Place / SOTA} in document reasoning ($<$3B class).}
+    \item \textbf{\footnotesize Frontier AI Safety Seminar (Metanthropic Session):} {\footnotesize Keynote deliverable on \textit{Attention Refraction (M-NAAR)} and eliminating hallucination vectors.}
+\end{itemize}
+\vspace{-2.5pt}
+
+% ==============================================================================
+% 6. ACHIEVEMENTS, CERTIFICATES & EXTRACURRICULAR
+% ==============================================================================
+\section{Special Achievements, Certifications \& Leadership}
+\begin{itemize}[leftmargin=1.05em, itemsep=0.4pt, parsep=0pt, topsep=1pt]
+    \item \textbf{\footnotesize Honors \& Benchmark Records:} {\footnotesize \#1 Rank ICDAR 2025 DIMT Challenge; authored models with cumulative 18,000+ open-source downloads.}
+    \item \textbf{\footnotesize Stanford University Certifications:} {\footnotesize \textit{Machine Learning Specialization} (Deep Learning) $\vert$ \textit{Algorithms Specialization} (NP-Completeness).}
+    \item \textbf{\footnotesize Extracurricular \& Open Source Leadership:} {\footnotesize Core contributor to systems trees (\textit{TiDB}, \textit{Linux Kernel} patches); mentor to university AI labs.}
+\end{itemize}
+
+\end{document}
