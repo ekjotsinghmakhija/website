@@ -115,9 +115,9 @@ export default function BentoHero() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 font-mono text-xs">
           <div className="p-5 rounded bg-zinc-950/60 border border-zinc-800 flex flex-col justify-between">
             <div>
-              <h4 className="text-sm font-semibold text-white mb-2 underline decoration-zinc-600 underline-offset-4">
+              <h3 className="text-sm font-semibold text-white mb-2 underline decoration-zinc-600 underline-offset-4">
                 AI Research & Safety
-              </h4>
+              </h3>
               <p className="text-xs text-zinc-300 leading-relaxed font-sans mt-2">
                 Large-Scale Pre-Training, Sparse MoE Routing, Vision-Language Models (VLMs), Mechanistic Interpretability, Sparse Autoencoders (SAEs), Intrinsic Alignment (M-NAAR), RLVR.
               </p>
@@ -129,9 +129,9 @@ export default function BentoHero() {
 
           <div className="p-5 rounded bg-zinc-950/60 border border-zinc-800 flex flex-col justify-between">
             <div>
-              <h4 className="text-sm font-semibold text-white mb-2 underline decoration-zinc-600 underline-offset-4">
+              <h3 className="text-sm font-semibold text-white mb-2 underline decoration-zinc-600 underline-offset-4">
                 Systems & Infrastructure
-              </h4>
+              </h3>
               <p className="text-xs text-zinc-300 leading-relaxed font-sans mt-2">
                 Autonomous Multi-Agent OS, WASM Sandboxing, Graph-Vector DBs, PostgreSQL Internals (RLS, CDC), Distributed Systems, High-Concurrency Architectures.
               </p>
@@ -143,9 +143,9 @@ export default function BentoHero() {
 
           <div className="p-5 rounded bg-zinc-950/60 border border-zinc-800 flex flex-col justify-between">
             <div>
-              <h4 className="text-sm font-semibold text-white mb-2 underline decoration-zinc-600 underline-offset-4">
+              <h3 className="text-sm font-semibold text-white mb-2 underline decoration-zinc-600 underline-offset-4">
                 Languages & Core Stack
-              </h4>
+              </h3>
               <p className="text-xs text-zinc-300 leading-relaxed font-sans mt-2">
                 Rust, C/C++, Go, Python, TypeScript, PyTorch, ONNX Runtime, CUDA, vLLM, FlashAttention-3, Linux Systems Administration, x86 Assembly.
               </p>
