@@ -108,9 +108,9 @@ export default function BentoHero() {
 
       {/* Core Technical Focus - enriched with project references & systems */}
       <div className="mt-12 pt-8 border-t border-dashed border-zinc-700/80">
-        <h3 className="text-xs font-mono uppercase tracking-wider text-zinc-400 mb-5">
+        <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-400 mb-5">
           Core Technical Focus & Research Vector
-        </h3>
+        </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 font-mono text-xs">
           <div className="p-5 rounded bg-zinc-950/60 border border-zinc-800 flex flex-col justify-between">
