@@ -69,9 +69,9 @@ export default function GridStackAndEducation() {
                 </span>
               </div>
 
-              <h4 className="text-lg font-bold text-white mb-1.5">
+              <h3 className="text-lg font-bold text-white mb-1.5">
                 Vellore Institute of Technology (VIT)
-              </h4>
+              </h3>
               <p className="text-sm font-medium text-zinc-300 mb-3">
                 B.Tech. in Computer Science and Engineering
               </p>
