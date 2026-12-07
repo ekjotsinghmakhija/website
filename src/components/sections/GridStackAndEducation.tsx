@@ -80,7 +80,7 @@ export default function GridStackAndEducation() {
               </p>
             </div>
 
-            <div className="pt-4 mt-6 border-t border-dashed border-zinc-800 text-[11px] font-mono text-zinc-500">
+            <div className="pt-4 mt-6 border-t border-dashed border-zinc-800 text-[11px] font-mono text-zinc-400">
               VIT Bhopal, India
             </div>
           </div>
@@ -95,7 +95,7 @@ export default function GridStackAndEducation() {
                     Accreditations & Specializations
                   </span>
                 </div>
-                <span className="text-xs font-mono text-zinc-500">Verified Credentials</span>
+                <span className="text-xs font-mono text-zinc-400">Verified Credentials</span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

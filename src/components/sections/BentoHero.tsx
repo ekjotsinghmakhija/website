@@ -65,6 +65,7 @@ export default function BentoHero() {
               alt="Ekjot Singh"
               fill
               priority
+              fetchPriority="high"
               sizes="(max-width: 1024px) 100vw, 40vw"
               className="object-cover scale-110 origin-[center_55%] -translate-y-[5%]"
             />
@@ -121,7 +122,7 @@ export default function BentoHero() {
                 Large-Scale Pre-Training, Sparse MoE Routing, Vision-Language Models (VLMs), Mechanistic Interpretability, Sparse Autoencoders (SAEs), Intrinsic Alignment (M-NAAR), RLVR.
               </p>
             </div>
-            <div className="mt-4 pt-3 border-t border-dashed border-zinc-850 text-[11px] text-zinc-500 font-mono">
+            <div className="mt-4 pt-3 border-t border-dashed border-zinc-850 text-[11px] text-zinc-400 font-mono">
               Refs: Arvi 20B, MahenOCR, DDPTECMGLGM, CFG Protocol
             </div>
           </div>
@@ -135,7 +136,7 @@ export default function BentoHero() {
                 Autonomous Multi-Agent OS, WASM Sandboxing, Graph-Vector DBs, PostgreSQL Internals (RLS, CDC), Distributed Systems, High-Concurrency Architectures.
               </p>
             </div>
-            <div className="mt-4 pt-3 border-t border-dashed border-zinc-850 text-[11px] text-zinc-500 font-mono">
+            <div className="mt-4 pt-3 border-t border-dashed border-zinc-850 text-[11px] text-zinc-400 font-mono">
               Refs: AEGIS, Tealbase, ParachuteDB, VostSQL, TiDB, Linux Kernel
             </div>
           </div>
@@ -149,7 +150,7 @@ export default function BentoHero() {
                 Rust, C/C++, Go, Python, TypeScript, PyTorch, ONNX Runtime, CUDA, vLLM, FlashAttention-3, Linux Systems Administration, x86 Assembly.
               </p>
             </div>
-            <div className="mt-4 pt-3 border-t border-dashed border-zinc-850 text-[11px] text-zinc-500 font-mono">
+            <div className="mt-4 pt-3 border-t border-dashed border-zinc-850 text-[11px] text-zinc-400 font-mono">
               Refs: Chromabase, pg_listen, httpfromtcp, SIM8086, Buttery Auth
             </div>
           </div>

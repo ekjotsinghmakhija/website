@@ -59,7 +59,7 @@ export default function Footer() {
                 rel="noreferrer"
                 className="text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1"
               >
-                GitHub <ArrowUpRight size={12} className="text-zinc-500" />
+                GitHub <ArrowUpRight size={12} className="text-zinc-400" />
               </a>
               <span className="text-zinc-700">/</span>
               <a
@@ -68,7 +68,7 @@ export default function Footer() {
                 rel="noreferrer"
                 className="text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1"
               >
-                Twitter / X <ArrowUpRight size={12} className="text-zinc-500" />
+                Twitter / X <ArrowUpRight size={12} className="text-zinc-400" />
               </a>
               <span className="text-zinc-700">/</span>
               <a
@@ -77,7 +77,7 @@ export default function Footer() {
                 rel="noreferrer"
                 className="text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1"
               >
-                LinkedIn <ArrowUpRight size={12} className="text-zinc-500" />
+                LinkedIn <ArrowUpRight size={12} className="text-zinc-400" />
               </a>
               <span className="text-zinc-700">/</span>
               <a
@@ -149,7 +149,7 @@ export default function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-zinc-500 hover:text-zinc-300 transition-colors inline-flex items-center gap-1"
+                    className="text-zinc-400 hover:text-zinc-300 transition-colors inline-flex items-center gap-1"
                   >
                     {item.label}
                   </Link>
@@ -157,7 +157,7 @@ export default function Footer() {
               ))}
             </ul>
             <div className="mt-4 pt-3 border-t border-zinc-900">
-              <span className="text-[11px] font-mono text-zinc-500 leading-tight block">
+              <span className="text-[11px] font-mono text-zinc-400 leading-tight block">
                 Standardized for web crawlers & LLM reasoning agents.
               </span>
             </div>
@@ -166,7 +166,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Colophon & Status */}
-        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-zinc-500">
+        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-zinc-400">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>© {currentYear} Ekjot Singh.</span>
             <span className="hidden sm:inline text-zinc-800">•</span>

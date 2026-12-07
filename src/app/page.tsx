@@ -1,6 +1,7 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/sections/Footer";
 import InteractiveGrid from "@/components/ui/InteractiveGrid";
+import ScrollProgress from "@/components/ui/ScrollProgress";
 import BentoHero from "@/components/sections/BentoHero";
 import GridExperience from "@/components/sections/GridExperience";
 import GridProjects from "@/components/sections/GridProjects";
@@ -11,6 +12,7 @@ import GridNotebook from "@/components/sections/GridNotebook";
 export default function PersonalHome() {
   return (
     <div className="min-h-screen font-sans selection:bg-cyan-500 selection:text-black overflow-x-hidden bg-[#030304] text-zinc-100">
+      <ScrollProgress />
       <Navbar />
 
       {/* Subtle modern background grid */}

@@ -59,17 +59,19 @@ export default function Navbar() {
 
             <div className="h-4 w-[1px] bg-zinc-800 mx-1" />
 
-            <Link
+            <a
               href="/resume.pdf"
               target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-white transition-colors"
             >
               CV
-            </Link>
+            </a>
             <a
               href={SOCIALS.github}
               target="_blank"
               rel="noreferrer"
+              aria-label="GitHub Profile"
               className="hover:text-white transition-colors"
             >
               <Github size={18} />
