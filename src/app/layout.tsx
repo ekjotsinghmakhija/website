@@ -8,8 +8,7 @@ import { Newsreader } from "next/font/google";
 const newsreader = Newsreader({
   subsets: ["latin"],
   variable: "--font-newsreader",
-  display: "swap",
-  style: ["normal", "italic"],
+  display: "optional",
 });
 
 export const viewport = {
