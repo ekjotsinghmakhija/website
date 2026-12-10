@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { SOCIALS } from "@/lib/socials";
 import { Menu, X } from "lucide-react";
+import ThemeToggle from "@/components/ui/ThemeToggle";
 import { GithubIcon as Github } from "@/components/icons/GithubIcon";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -82,16 +83,20 @@ export default function Navbar() {
             >
               CONTACT
             </a>
+            <ThemeToggle />
           </div>
 
           {/* MOBILE TOGGLE */}
-          <button
-            className="md:hidden text-white z-50 p-2"
-            onClick={() => setIsOpen(!isOpen)}
-            aria-label="Toggle Navigation"
-          >
-            {isOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
+          <div className="md:hidden flex items-center gap-2 z-50">
+            <ThemeToggle />
+            <button
+              className="text-white p-2"
+              onClick={() => setIsOpen(!isOpen)}
+              aria-label="Toggle Navigation"
+            >
+              {isOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
+          </div>
         </div>
       </nav>
 
